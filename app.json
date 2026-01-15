@@ -1,0 +1,59 @@
+{
+  "expo": {
+    "name": "followup",
+    "slug": "followup",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "followup",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourcompany.followup",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Followup needs microphone access to record meetings and generate follow-up emails.",
+        "NSCalendarsUsageDescription": "Followup needs calendar access to show your upcoming meetings and pre-fill meeting details.",
+        "NSCalendarsFullAccessUsageDescription": "Followup needs calendar access to show your upcoming meetings and pre-fill meeting details."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "expo-audio",
+      [
+        "expo-notifications",
+        {
+          "color": "#4A90D9"
+        }
+      ],
+      [
+        "expo-calendar",
+        {
+          "calendarPermission": "Followup needs calendar access to show your upcoming meetings."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
